@@ -8,13 +8,7 @@ pipeline {
             }
         }
 
-        stage('Build') {
-            steps {
-                sh 'echo "Building project..."'
-            }
-        }
-
-        stage('Run') {
+        stage('Run App') {
             steps {
                 sh 'node app.js'
             }

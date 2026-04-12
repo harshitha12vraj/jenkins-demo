@@ -1,1 +1,1 @@
-console.log("Hello from Jenkins Pipeline");
+console.log("App is running from Jenkins 🚀");
